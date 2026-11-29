@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /search/
+Disallow: /index.xml
+Disallow: /index.json
+Disallow: /404.html
+
+Sitemap: https://stackzeng.com/sitemap.xml
