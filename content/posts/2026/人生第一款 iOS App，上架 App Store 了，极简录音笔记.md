@@ -12,6 +12,8 @@ tags: ["Case-studies"]
 
 极简语音笔记，目前只在美区 App Store 上架，因为中国区上架需要备案太费时间。
 
+![](/images/2026/IMG_3382.jpeg)
+
 ![](/images/2026/IMG_3215%201.png)
 
 ![](/images/2026/IMG_3214%201.png)
