@@ -47,6 +47,10 @@ slug: "feishu-app-id-secret-setup"
 
 ![开通 bitable:app 多维表格应用身份权限](/images/2026/Snipaste_2026-12-06_12-50-18.png)
 
+如果是知识库的 wiki 多维表格，搜索 `wiki:node:read`，勾选「查看知识空间节点信息」。
+
+![开通 bitable:app 多维表格应用身份权限](/images/2026/Snipaste_2026-12-09_10-29-42.png)
+
 ## 4. 发布应用版本
 
 打开左侧的 **「版本管理与发布」**，点击「创建版本」。
