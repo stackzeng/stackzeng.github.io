@@ -16,7 +16,7 @@ images:
 
 本地收藏无需注册或登录。需要在飞书里整理时，连接自己的多维表格，就能双向同步网站和关键词。
 
-<a href="https://chromewebstore.google.com/detail/%E7%BD%91%E7%AB%99%E4%B8%8E%E5%85%B3%E9%94%AE%E8%AF%8D%E6%94%B6%E8%97%8F%E5%8A%A9%E6%89%8B/pogdanppfjiafncnbfaboepemndgkfoa" target="_blank" rel="noopener noreferrer"><strong>在 Chrome 应用商店安装「网站与关键词收藏助手」</strong></a> · [飞书同步配置教程](/posts/2026/feishu-app-id-secret-setup/)
+<a href="https://chromewebstore.google.com/detail/%E7%BD%91%E7%AB%99%E4%B8%8E%E5%85%B3%E9%94%AE%E8%AF%8D%E6%94%B6%E8%97%8F%E5%8A%A9%E6%89%8B/pogdanppfjiafncnbfaboepemndgkfoa" target="_blank" rel="noopener noreferrer"><strong>在 Chrome 应用商店安装「网站与关键词收藏助手」</strong></a> 
 
 | 想做什么 | 在插件里怎么操作 |
 | --- | --- |
@@ -123,5 +123,5 @@ images:
 
 如果你在做独立开发、网站出海、SEO 选词或竞品调研，经常想弄清楚「这个词是在哪儿看到的」「当时为什么收藏这个站」「上次研究到哪一步」，这就是我做这款插件想解决的三个问题。
 
-<a href="https://chromewebstore.google.com/detail/%E7%BD%91%E7%AB%99%E4%B8%8E%E5%85%B3%E9%94%AE%E8%AF%8D%E6%94%B6%E8%97%8F%E5%8A%A9%E6%89%8B/pogdanppfjiafncnbfaboepemndgkfoa" target="_blank" rel="noopener noreferrer">网站与关键词收藏助手 · Chrome 应用商店</a> · [收藏数据与隐私说明](/website-keyword-collector-privacy/)
+<a href="https://chromewebstore.google.com/detail/%E7%BD%91%E7%AB%99%E4%B8%8E%E5%85%B3%E9%94%AE%E8%AF%8D%E6%94%B6%E8%97%8F%E5%8A%A9%E6%89%8B/pogdanppfjiafncnbfaboepemndgkfoa" target="_blank" rel="noopener noreferrer">网站与关键词收藏助手 · Chrome 应用商店</a> 
 
