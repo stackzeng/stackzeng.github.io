@@ -6,8 +6,8 @@ slug: "website-keyword-collector"
 description: "用图片压缩工具站举个例子，看看怎么在 Chrome 里保存竞品页面、积累长尾关键词、追溯来源，再把调研记录同步到飞书。"
 summary: "做英文工具站，看到一个想研究的网站和几个值得跟进的关键词，怎么一起记下来？我做了一个 Chrome 插件，让每个词都能找到当时看到它的网页。"
 ShowToc: false
-images:
-  - "/images/2027/website-keyword-collector-cover.png"
+cover:
+  image: "/images/2027/website-keyword-collector-cover.png"
 ---
 
 **「网站与关键词收藏助手」是我为独立开发者和 SEO 从业者做的 Chrome 插件。** 
